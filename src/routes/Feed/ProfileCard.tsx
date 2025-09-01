@@ -14,7 +14,12 @@ const ProfileCard: React.FC<Props> = () => {
       </div>
       <div className="content">
         <div className="top">
-          <Image src={CONFIG.profile.image} fill alt="" />
+          <Image
+            src={CONFIG.profile.image}
+            fill
+            alt=""
+            style={{ objectFit: "cover", display: "" }}
+          />
         </div>
         <div className="mid">
           <div className=" name">{CONFIG.profile.name}</div>
@@ -36,9 +41,10 @@ const StyledWrapper = styled.div`
   > .content {
     margin-bottom: 2.25rem;
     border-radius: 1rem;
+    position: relative;
     width: 100%;
     background-color: ${({ theme }) =>
-      theme.scheme === "light" ? "white" : theme.colors.gray4};
+      theme.scheme === "light" ? "white" : theme.colors.gray6};
     @media (min-width: 768px) {
       padding: 1rem;
     }
@@ -48,6 +54,7 @@ const StyledWrapper = styled.div`
     .top {
       position: relative;
       width: 100%;
+      background-color: transparent;
       &:after {
         content: "";
         display: block;

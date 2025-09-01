@@ -1,11 +1,11 @@
 const CONFIG = {
   // profile setting (required)
   profile: {
-    name: "morethanmin",
-    image: "/avatar.svg", // If you want to create your own notion avatar, check out https://notion-avatar.vercel.app
-    role: "frontend developer",
+    name: "koras02",
+    image: "/favicon.ico", // If you want to create your own notion avatar, check out https://notion-avatar.vercel.app
+    role: "fullstack developer",
     bio: "I develop everything using node.",
-    email: "morethanmin.dev@gmail.com",
+    email: "wjdgh0727@gmail.com",
     linkedin: "morethanmin",
     github: "morethanmin",
     instagram: "",
